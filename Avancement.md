@@ -1,7 +1,16 @@
-# Ce qui est fait
+# Rapport d'avancement
 
-* yes on est bon
+## Ce qui est fait
 
-# Ce qui reste à faire
+* page d'acceuil
+* page boutique
+* page des réparations
+* page des dons
+* chatbot intégré
 
-* allo
+## Ce qui reste à faire
+
+* Faire communiquer les différentes pages entre elles
+* Entrainement de l'agent conversationnel et maintenance
+* Définir un design uniforme et logique (Gabari) pour assurer la cohérence entre les différentes pages
+* Améliorer l'interface graphique pour les télééphones mobiles
