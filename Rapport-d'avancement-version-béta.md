@@ -1,5 +1,3 @@
-# Rapport d'avancement
-
 ## Ce qui est fait
 
 * page d'acceuil
