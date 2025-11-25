@@ -5,6 +5,9 @@
 * page des réparations
 * page des dons
 * chatbot intégré
+* Hébergement du site Web sur github. <br>
+[cliquer pour acceder au site](https://programmation-web.github.io/site_web/)
+
 
 ## Ce qui reste à faire
 
