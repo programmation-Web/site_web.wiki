@@ -1,3 +1,5 @@
+
+# Rapport d'avancement : 
 ## Ce qui est fait
 
 * page d'acceuil
@@ -15,3 +17,12 @@
 * Entrainement de l'agent conversationnel et maintenance
 * Définir un design uniforme et logique (Gabari) pour assurer la cohérence entre les différentes pages
 * Améliorer l'interface graphique pour les télééphones mobiles
+
+
+# Modifications apportées 
+
+## Intégration d'un agent conversationnel 
+
+* Dans la présentation initiale, on n'avait pas pensé à untégrer un Chat bot dans notre site Web
+* On a décidé de le faire pour améliorer l'expérience utilisateur
+* 
