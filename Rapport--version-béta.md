@@ -17,7 +17,8 @@
 
 * Faire communiquer les pages entre elles 
 * faire en sorte que chaque page puisse avoir un point d'accès vers la page d'acceuil
-
+* On doit pouvoir acceder à la page des réparations en clliquant sur réserver une réparation
+* On doit pouvoir accéder vers la page des boutiques en cliquant sur magasiner les articles recyclés
 
 
 ### Travail à moyen terme
