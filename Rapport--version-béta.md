@@ -13,13 +13,26 @@
 
 ## Ce qui reste à faire
 
-* Faire communiquer les différentes pages entre elles
-* Entrainement de l'agent conversationnel et maintenance
+### Quick wins
+
+* Faire communiquer les pages entre elles 
+* faire en sorte que chaque page puisse avoir un point d'accès vers la page d'acceuil
+
+
+
+### Travail à moyen terme
+
+* Entrainement et intégration d'un chat bot basé sur les mots clés 
+* Améliorer l'interface graphique pour les télééphones mobiles 
 * Définir un design uniforme et logique (Gabari) pour assurer la cohérence entre les différentes pages
-* Améliorer l'interface graphique pour les télééphones mobiles
+* Conception d'une base des données dans notre site web
 
+### Travail à long terme
 
-# Modifications apportées 
+* Recrutement et formation des préposés au renseignement qui guideront les clients via le chat
+* Intégration d'une section liée à la publicité, où les marques viendront faire la promotion de leurs articles
+
+# Modifications apportées sur le travail de base
 
 ## Intégration d'un agent conversationnel 
 
