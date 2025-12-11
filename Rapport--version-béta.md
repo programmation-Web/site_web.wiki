@@ -7,25 +7,21 @@
 * page des réparations
 * page des dons
 * chatbot intégré
+* Gestion des accès via l'onglet connexion, déconnexion
 * Hébergement du site Web sur github. <br>
 [cliquer pour acceder au site](https://programmation-web.github.io/site_web/)
 
 
 ## Ce qui reste à faire
 
-### Quick wins
-
-* Faire communiquer les pages entre elles 
-* faire en sorte que chaque page puisse avoir un point d'accès vers la page d'acceuil
-* On doit pouvoir accéder vers la page des boutiques en cliquant sur magasiner les articles recyclés
+* Faire la présentation en classe
 
 
 ### Travail à moyen terme
 
-* Entrainement et intégration d'un chat bot basé sur les mots clés 
-* Améliorer l'interface graphique pour les télééphones mobiles 
-* Définir un design uniforme et logique (Gabari) pour assurer la cohérence entre les différentes pages
-* Conception d'une base des données dans notre site web
+* Continuer l'entrainement du bot, en se servant des loggs, observer les questions fréquament posées et améliorer les réponses 
+* Faire la maintenance du site à partir des critiques des utilisateurs et de l'expérience utilisateur
+* Analyser l'évolution des bases des données et ressortir les patterns, pour maximiser notre action vers les services les plus en demande
 
 ### Travail à long terme
 
@@ -36,6 +32,5 @@
 
 ## Intégration d'un agent conversationnel 
 
-* Dans la présentation initiale, on n'avait pas pensé à untégrer un Chat bot dans notre site Web
+* Dans la présentation initiale, on n'avait pas pensé à intégrer un Chat bot dans notre site Web
 * On a décidé de le faire pour améliorer l'expérience utilisateur
-* 
